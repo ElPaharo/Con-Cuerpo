@@ -27,7 +27,7 @@ window.PRODUCTOS = [
     resumen: "Una manual muy estrecha para aprender sin llenar la encimera.",
     pros: ["Solo 15 cm de ancho", "Lanza de vapor para espumar la leche a tu gusto", "Admite café molido y monodosis ESE"],
     contras: ["No lleva molinillo", "Tienes que dosificar, prensar y limpiar el portafiltro", "Depósito de agua pequeño"],
-    enlace: ""
+    enlace: "https://link.amazon/B03xLBMeo"
   },
   // Amazon.es: Cecotec Cremmaet Compactccino (ASIN visto: B0BQ1JYHSX). Ojo: la versión "Steam" NO lleva leche automática.
   {
@@ -36,7 +36,7 @@ window.PRODUCTOS = [
     resumen: "Superautomática con leche integrada en la gama más baja.",
     pros: ["Muele el grano y hace la leche sola", "Incluye depósito de leche", "Pantalla táctil para elegir la bebida"],
     contras: ["Depósito de agua pequeño (1,1 L)", "El circuito de leche hay que limpiarlo a menudo", "Mide el hueco: las fuentes dan entre 19 y 26 cm de ancho"],
-    enlace: ""
+    enlace: "https://link.amazon/B03uj2Pul"
   },
   // Amazon.es: Sage The Bambino SES450 (ASIN visto: B0BG8SJ62P). No es la "Bambino Plus".
   {
@@ -45,7 +45,7 @@ window.PRODUCTOS = [
     resumen: "Una manual compacta que calienta en segundos.",
     pros: ["Lista para usar en unos segundos", "Compacta: unos 19,5 cm de ancho", "Lanza de vapor para hacer microespuma"],
     contras: ["No lleva molinillo", "La leche la espumas tú", "Sacar un buen café pide práctica"],
-    enlace: ""
+    enlace: "https://link.amazon/B01JufEZa"
   },
   // Amazon.es: Philips Serie 2200 LatteGo EP2231/40 (ASIN visto: B07MMSWP78)
   {
@@ -54,7 +54,7 @@ window.PRODUCTOS = [
     resumen: "Del grano a la taza, con leche incluida y pocos botones.",
     pros: ["Molinillo cerámico integrado", "Sistema de leche LatteGo sin tubos, fácil de enjuagar", "Depósito de agua de 1,8 L"],
     contras: ["Solo tres bebidas", "Alta (unos 43 cm): comprueba que cabe bajo el mueble", "Hace ruido al moler, como cualquier superautomática"],
-    enlace: ""
+    enlace: "https://link.amazon/B02nMqzvN"
   },
   // Amazon.es: Sage The Barista Express SES875 (ASIN visto: B07HRCQ7L3)
   {
@@ -63,7 +63,7 @@ window.PRODUCTOS = [
     resumen: "Manual con molinillo dentro, para quien quiere aprender en serio.",
     pros: ["Molinillo cónico integrado", "Controlas molienda, dosis y leche", "Todo en un solo aparato"],
     contras: ["Grande y pesada", "Tiene curva de aprendizaje", "Sin oferta puede pasar de 600 €"],
-    enlace: ""
+    enlace: "https://link.amazon/B048IMTZM"
   },
   // Amazon.es: De'Longhi Magnifica Evo ECAM290.61.B (comprueba el código exacto: hay varias Evo)
   {
@@ -72,6 +72,6 @@ window.PRODUCTOS = [
     resumen: "Superautomática cómoda para una casa con muchos cafés.",
     pros: ["Cinco bebidas con un toque", "Jarra de leche con sistema LatteCrema", "Depósito de 1,8 L y 250 g de grano"],
     contras: ["La jarra de leche va a la nevera y hay que limpiarla", "Hace ruido al moler, como cualquier superautomática", "Menos control sobre el café que una manual"],
-    enlace: ""
+    enlace: "https://link.amazon/B0b4fY7Pk"
   }
 ];
